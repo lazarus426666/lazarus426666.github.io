@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ToolShield — Open-Source AI & MCP Security Scanners</title>
+  <meta name="description" content="ToolShield Security Tools publishes open-source scanners for MCP tool schemas and AI coding agent rules. Use ToolShield Audit and AgentRulesLint to harden developer workflows, generate deterministic findings, and ship safer automation.">
+  <link rel="canonical" href="https://lazarus426666.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ToolShield — Open-Source AI & MCP Security Scanners">
+  <meta property="og:description" content="Open-source security scanners for MCP tool schemas and AI coding agent rules, with deterministic checks, CLI workflows, and GitHub Actions.">
+  <meta property="og:url" content="https://lazarus426666.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+  <style>
+    :root{color-scheme:dark;--bg:#08111f;--panel:#0f1b2d;--panel2:#12233a;--text:#e7eefc;--muted:#9db0d0;--accent:#67d4ff;--accent2:#8bffcf;--line:rgba(255,255,255,.08);--shadow:0 20px 60px rgba(0,0,0,.35)}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(circle at top,#123056 0,var(--bg) 45%);color:var(--text)}a{color:inherit}.wrap{max-width:1140px;margin:0 auto;padding:28px 20px 64px}.hero,.card,.price,.snippet{background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.015));border:1px solid var(--line);box-shadow:var(--shadow);border-radius:22px}.hero{padding:40px}.eyebrow{display:inline-flex;gap:.5rem;align-items:center;padding:8px 12px;border-radius:999px;background:rgba(103,212,255,.08);color:var(--accent);font-weight:700;letter-spacing:.02em}.grid{display:grid;gap:18px}.hero h1{font-size:clamp(2.2rem,5vw,4.4rem);line-height:1.02;margin:18px 0 14px}.lead{max-width:70ch;color:var(--muted);font-size:1.08rem}.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 16px;border-radius:14px;text-decoration:none;font-weight:700;border:1px solid transparent}.btn.primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#05101d}.btn.secondary{background:rgba(255,255,255,.03);border-color:var(--line)}.section{margin-top:22px}.section h2{margin:0 0 12px;font-size:1.4rem}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:24px;background:linear-gradient(180deg,var(--panel),var(--panel2))}.card h3{margin:0 0 10px;font-size:1.35rem}.pill{display:inline-block;margin:0 8px 8px 0;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.06);color:var(--muted);font-size:.9rem}.links a{display:inline-block;margin:8px 10px 0 0;color:var(--accent)}.price-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.price{padding:22px;background:rgba(255,255,255,.03)}.price strong{font-size:1.8rem}.snippet{padding:18px;overflow:auto;background:#07101d;border-radius:18px}.snippet pre{margin:0;white-space:pre-wrap;word-break:break-word;color:#d8e7ff}.footer{margin-top:22px;color:var(--muted);font-size:.95rem}@media (max-width:860px){.cards,.price-grid{grid-template-columns:1fr}.hero{padding:28px}.wrap{padding-inline:14px}}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://lazarus426666.github.io/#website",
+        "url": "https://lazarus426666.github.io/",
+        "name": "ToolShield Security Tools",
+        "description": "Open-source AI and MCP security scanners for developer workflows.",
+        "publisher": {"@id": "https://lazarus426666.github.io/#organization"}
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://lazarus426666.github.io/#organization",
+        "name": "ToolShield Security Tools",
+        "url": "https://lazarus426666.github.io/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "ToolShield Audit",
+        "applicationCategory": "SecurityApplication",
+        "operatingSystem": "Web, CLI, GitHub Actions, MCP Server",
+        "description": "MCP Tool Schema Security & Interop Scanner with 25 deterministic rules.",
+        "url": "https://app.toolshield-audit.workers.dev",
+        "softwareVersion": "1.0"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "AgentRulesLint",
+        "applicationCategory": "SecurityApplication",
+        "operatingSystem": "Web, CLI, GitHub Actions",
+        "description": "AI Coding Agent Rules Security Linter for .cursorrules, AGENTS.md, CLAUDE.md, and .github/copilot-instructions.md with 20 deterministic rules and SARIF 2.1.0.",
+        "url": "https://app.toolshield-audit.workers.dev/rules",
+        "softwareVersion": "1.0"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <span class="eyebrow">ToolShield Security Tools</span>
+      <h1>ToolShield — Open-Source AI & MCP Security Scanners</h1>
+      <p class="lead">Ship safer AI workflows with deterministic security checks for MCP tool schemas and agent rule files. Built for developers, optimized for GitHub Pages, and designed for fast public verification.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="https://app.toolshield-audit.workers.dev">Launch Live Scanner</a>
+        <a class="btn secondary" href="#tools">Explore Tools</a>
+        <a class="btn secondary" href="#pricing">View Pricing</a>
+      </div>
+    </section>
+
+    <section class="section grid cards" id="tools">
+      <article class="card">
+        <h3>ToolShield Audit</h3>
+        <p>MCP Tool Schema Security &amp; Interop Scanner — 25 deterministic rules, CLI, stdio MCP Server, GitHub Action.</p>
+        <div>
+          <span class="pill">25 deterministic rules</span>
+          <span class="pill">CLI</span>
+          <span class="pill">stdio MCP Server</span>
+          <span class="pill">GitHub Action</span>
+        </div>
+        <div class="links">
+          <a href="https://app.toolshield-audit.workers.dev">Live Scanner</a>
+          <a href="https://github.com/lazarus426666/toolshield-audit">Repo</a>
+          <a href="https://app.toolshield-audit.workers.dev/guides/mcp-tool-poisoning">Guide</a>
+        </div>
+      </article>
+      <article class="card">
+        <h3>AgentRulesLint</h3>
+        <p>AI Coding Agent Rules Security Linter for <code>.cursorrules</code>, <code>AGENTS.md</code>, <code>CLAUDE.md</code>, and <code>.github/copilot-instructions.md</code> — 20 deterministic rules, SARIF 2.1.0, GitHub Action.</p>
+        <div>
+          <span class="pill">20 deterministic rules</span>
+          <span class="pill">SARIF 2.1.0</span>
+          <span class="pill">GitHub Action</span>
+        </div>
+        <div class="links">
+          <a href="https://app.toolshield-audit.workers.dev/rules">Live Scanner</a>
+          <a href="https://github.com/lazarus426666/agent-rules-lint">Repo</a>
+          <a href="https://app.toolshield-audit.workers.dev/guides/cursorrules-security">Guide</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="section grid price-grid" id="pricing">
+      <div class="price"><strong>$19</strong><div>Deep AI Remediation Audit</div><div class="lead">One-time checkout for a focused expert audit. Instant Stripe Checkout, no subscription.</div></div>
+      <div class="price"><strong>$49</strong><div>Team 5-Pack</div><div class="lead">One-time checkout for small teams. Instant Stripe Checkout, no subscription.</div></div>
+    </section>
+
+    <section class="section grid" id="quickstart">
+      <article class="card">
+        <h2>Quick-start GitHub Actions</h2>
+        <div class="snippet"><pre>name: ToolShield Audit
+on: [push, pull_request]
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npx github:lazarus426666/toolshield-audit</pre></div>
+      </article>
+      <article class="card">
+        <h2>Quick-start CLI</h2>
+        <div class="snippet"><pre>npx github:lazarus426666/toolshield-audit
+npx github:lazarus426666/agent-rules-lint</pre></div>
+      </article>
+    </section>
+
+    <p class="footer">Public developer security branding for ToolShield Audit and AgentRulesLint.</p>
+  </main>
+</body>
+</html>
