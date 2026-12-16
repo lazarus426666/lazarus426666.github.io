@@ -3,144 +3,151 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MCP Security Tools Hub</title>
-  <meta name="description" content="Public hub for ToolShield Audit, Live MCP & AI Agent Security Directory, and four hosted MCP security tools with a Pro CI/CD API Key offer.">
   <meta name="robots" content="index,follow">
+  <meta name="description" content="Public MCP security hub with live tools, directory access, and copy-pasteable MCP server configuration.">
+  <title>MCP Security Tools Hub</title>
   <link rel="canonical" href="https://lazarus426666.github.io/">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root{color-scheme:dark;--bg:#070b14;--panel:#0e1628;--panel2:#101b31;--line:#22314d;--text:#e8eefc;--muted:#aebbd6;--accent:#7c9cff;--accent2:#35d0ba;--cta:#ffd166}
+    :root{color-scheme:dark;--bg:#08111f;--bg2:#0d1730;--card:#101b33;--card2:#0d172a;--line:#223457;--text:#edf3ff;--muted:#b2bfd8;--accent:#7ea2ff;--accent2:#42d5bf;--cta:#ffd46b}
     *{box-sizing:border-box}
-    body{margin:0;font-family:Inter,system-ui,sans-serif;line-height:1.6;color:var(--text);background:radial-gradient(circle at top,#12213e 0,#070b14 52%);}
-    main{max-width:1200px;margin:0 auto;padding:24px}
-    .hero{padding:24px 0 12px}
-    .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-    .card,.hero-card{border:1px solid var(--line);border-radius:18px;padding:18px;background:linear-gradient(180deg,var(--panel),var(--panel2));box-shadow:0 12px 40px rgba(0,0,0,.22)}
-    .hero-card{margin:18px 0 20px;border-color:rgba(124,156,255,.45)}
-    .pill{display:inline-block;padding:5px 10px;border-radius:999px;background:rgba(124,156,255,.14);color:#dbe4ff;font-size:12px;font-weight:800;margin:0 8px 8px 0;border:1px solid rgba(124,156,255,.18)}
-    .cta{display:inline-block;padding:13px 18px;border-radius:13px;background:linear-gradient(135deg,var(--cta),#ffb703);color:#161616;text-decoration:none;font-weight:800}
-    .cta.secondary{background:linear-gradient(135deg,var(--accent),#5eead4);color:#07111f}
-    a{color:#9fc1ff}
-    a:hover{color:#d7e4ff}
-    code,pre{background:#0a1220;border:1px solid #22314d;padding:2px 6px;border-radius:6px;color:#d9e4ff}
-    pre{overflow:auto;padding:14px}
-    ul{padding-left:20px}
-    .muted{color:var(--muted)}
-    .top-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0 0}
-    .feature-list{display:grid;gap:10px;margin-top:14px}
-    .feature-item{padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.03)}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,sans-serif;line-height:1.6;color:var(--text);background:radial-gradient(circle at top,#17315e 0,#08111f 46%,#050912 100%)}
+    main{max-width:1160px;margin:0 auto;padding:28px 20px 40px}
     h1,h2,h3,p{margin-top:0}
-    h1{font-size:clamp(2rem,4vw,3.4rem);margin-bottom:10px}
-    h2{margin-bottom:10px}
-    .small{font-size:.95rem}
+    h1{font-size:clamp(2.3rem,5vw,4.4rem);line-height:1.05;letter-spacing:-.04em;margin-bottom:14px}
+    h2{font-size:clamp(1.35rem,2vw,1.8rem);margin-bottom:10px}
+    h3{font-size:1rem;margin-bottom:8px}
+    a{color:#b8ccff;text-decoration:none}
+    a:hover{text-decoration:underline;color:#e1ebff}
+    .hero,.card,.panel{border:1px solid var(--line);border-radius:22px;background:linear-gradient(180deg,rgba(16,27,51,.92),rgba(13,23,42,.96));box-shadow:0 18px 60px rgba(0,0,0,.28)}
+    .hero{padding:34px 28px;margin-bottom:18px}
+    .sub{font-size:1.06rem;color:var(--muted);max-width:66ch}
+    .pills{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 20px}
+    .pill{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;background:rgba(126,162,255,.12);border:1px solid rgba(126,162,255,.22);color:#dfe8ff;font-weight:700;font-size:.86rem}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 18px;border-radius:14px;font-weight:800;letter-spacing:.01em;text-decoration:none;border:1px solid transparent}
+    .btn.primary{background:linear-gradient(135deg,var(--cta),#ffb84d);color:#132033}
+    .btn.secondary{background:linear-gradient(135deg,var(--accent),#64e0cf);color:#08111f}
+    .btn.ghost{border-color:rgba(177,191,216,.22);background:rgba(255,255,255,.03);color:var(--text)}
+    .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin:18px 0}
+    .card{padding:20px}
+    .tag{display:inline-block;margin-bottom:10px;padding:4px 10px;border-radius:999px;background:rgba(66,213,191,.1);border:1px solid rgba(66,213,191,.18);color:#bff4ec;font-size:.8rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+    .muted{color:var(--muted)}
+    .links{display:grid;gap:10px;margin-top:14px}
+    .links a,.list a{display:block;padding:11px 13px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.03)}
+    .panel{padding:20px;margin-top:18px}
+    pre{overflow:auto;padding:16px;border-radius:16px;background:#08111e;border:1px solid var(--line);color:#e6eeff;font-size:.95rem;line-height:1.5}
+    code{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
+    ul{margin:12px 0 0;padding-left:20px}
+    li{margin:8px 0}
+    .footer{margin-top:20px;color:var(--muted);font-size:.95rem}
+    @media (max-width:640px){main{padding:18px 14px 30px}.hero{padding:24px 18px}.btn{width:100%}}
   </style>
   <script type="application/ld+json">
   {
-    "@context":"https://schema.org",
-    "@graph":[
-      {
-        "@type":"WebSite",
-        "name":"MCP Security Tools Hub",
-        "url":"https://lazarus426666.github.io/",
-        "description":"Public hub for ToolShield Audit, Live MCP & AI Agent Security Directory, and hosted MCP security tools."
-      },
-      {
-        "@type":"ItemList",
-        "name":"Live MCP Security Tools and Directory",
-        "itemListOrder":"https://schema.org/ItemListOrderAscending",
-        "numberOfItems":8,
-        "itemListElement":[
-          {"@type":"ListItem","position":1,"item":{"@type":"SoftwareApplication","name":"ToolShield Audit","softwareVersion":"v1.8.0","applicationCategory":"SecurityApplication","operatingSystem":"Web","url":"https://app.toolshield-audit.workers.dev/","sameAs":"https://app.toolshield-audit.workers.dev/#pro"}},
-          {"@type":"ListItem","position":2,"item":{"@type":"SoftwareApplication","name":"Live MCP & AI Agent Security Directory","applicationCategory":"SecurityApplication","operatingSystem":"Web","url":"https://app.toolshield-audit.workers.dev/directory"}},
-          {"@type":"ListItem","position":3,"item":{"@type":"SoftwareApplication","name":"Docker Audit","softwareVersion":"v1.0.0","applicationCategory":"SecurityApplication","operatingSystem":"Web","url":"https://app.docker-audit.workers.dev/"}},
-          {"@type":"ListItem","position":4,"item":{"@type":"SoftwareApplication","name":"Agent Rules Lint","softwareVersion":"v1.1.3","applicationCategory":"SecurityApplication","operatingSystem":"Web","url":"https://app.agent-rules-lint.workers.dev/"}},
-          {"@type":"ListItem","position":5,"item":{"@type":"SoftwareApplication","name":"Actions Audit","softwareVersion":"v1.1.3","applicationCategory":"SecurityApplication","operatingSystem":"Web","url":"https://app.actions-audit.workers.dev/"}},
-          {"@type":"ListItem","position":6,"item":{"@type":"SoftwareApplication","name":"modelcontextprotocol/servers","applicationCategory":"SecurityApplication","operatingSystem":"Web","url":"https://github.com/modelcontextprotocol/servers"}},
-          {"@type":"ListItem","position":7,"item":{"@type":"SoftwareApplication","name":"github/github-mcp-server","applicationCategory":"SecurityApplication","operatingSystem":"Web","url":"https://github.com/github/github-mcp-server"}},
-          {"@type":"ListItem","position":8,"item":{"@type":"SoftwareApplication","name":"microsoft/playwright-mcp","applicationCategory":"SecurityApplication","operatingSystem":"Web","url":"https://github.com/microsoft/playwright-mcp"}}
-        ]
-      }
-    ]
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "MCP Security Tools Hub",
+    "url": "https://lazarus426666.github.io/",
+    "description": "Public MCP security hub with live tools, directory access, and copy-pasteable MCP server configuration.",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://app.toolshield-audit.workers.dev/directory",
+      "query-input": "required name=search_term_string"
+    }
   }
   </script>
 </head>
 <body>
   <main>
     <section class="hero">
+      <span class="tag">Official MCP Registry servers</span>
       <h1>MCP Security Tools Hub</h1>
-      <p><span class="pill">Open source</span><span class="pill">Hosted</span><span class="pill">MCP-ready</span><span class="pill">Public directory</span></p>
-      <p class="muted">Clean public tooling for live scans, registry links, directory discovery, and a paid pro workflow for deeper CI/CD review.</p>
-      <div class="top-actions">
-        <a class="cta" href="https://app.toolshield-audit.workers.dev/#pro">Get the $19 Pro CI/CD API Key</a>
-        <a class="cta secondary" href="https://app.toolshield-audit.workers.dev/directory">Open Live MCP &amp; AI Agent Security Directory</a>
+      <p class="sub">A crisp public landing page for live MCP security tools, the directory, and a ready-to-paste configuration for supported servers.</p>
+      <div class="pills">
+        <span class="pill">Live tools</span>
+        <span class="pill">Official registry</span>
+        <span class="pill">Public directory</span>
+        <span class="pill">Copy-paste config</span>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="https://app.toolshield-audit.workers.dev">Open ToolShield Audit</a>
+        <a class="btn secondary" href="https://app.toolshield-audit.workers.dev/directory">Browse Directory</a>
+        <a class="btn ghost" href="/#pro">Go to Pro</a>
       </div>
     </section>
 
-    <section class="hero-card">
-      <h2>Live MCP &amp; AI Agent Security Directory <small class="small">(30 Pre-Audited Repos)</small></h2>
-      <p class="muted">Fast access to the directory, featured live audit pages, and the Pro CI/CD API Key funnel.</p>
-      <div class="grid">
-        <div class="feature-item"><a href="https://app.toolshield-audit.workers.dev/directory">Browse the full live directory</a></div>
-        <div class="feature-item"><a href="https://app.toolshield-audit.workers.dev/#pro">Unlock the $19 Pro CI/CD API Key</a></div>
-        <div class="feature-item"><a href="https://github.com/modelcontextprotocol/servers">modelcontextprotocol/servers</a></div>
-        <div class="feature-item"><a href="https://github.com/github/github-mcp-server">github/github-mcp-server</a></div>
-        <div class="feature-item"><a href="https://github.com/microsoft/playwright-mcp">microsoft/playwright-mcp</a></div>
-        <div class="feature-item"><a href="https://github.com/cloudflare/mcp-server-cloudflare">cloudflare/mcp-server-cloudflare</a></div>
-        <div class="feature-item"><a href="https://github.com/anthropics/claude-code">anthropics/claude-code</a></div>
-        <div class="feature-item"><a href="https://github.com/stripe/agent-toolkit">stripe/agent-toolkit</a></div>
-        <div class="feature-item"><a href="https://github.com/awslabs/mcp">awslabs/mcp</a></div>
-        <div class="feature-item"><a href="https://github.com/docker/mcp-gateway">docker/mcp-gateway</a></div>
+    <section class="grid" aria-label="Live servers">
+      <article class="card">
+        <span class="tag">Registry server</span>
+        <h2>toolshield-audit</h2>
+        <p class="muted">Interactive scanner and the public hub.</p>
+        <p><a href="https://app.toolshield-audit.workers.dev">Launch app</a> · <a href="https://registry.modelcontextprotocol.io/servers/io.github.lazarus426666/toolshield-audit">Official MCP Registry</a></p>
+      </article>
+      <article class="card">
+        <span class="tag">Registry server</span>
+        <h2>docker-audit</h2>
+        <p class="muted">Dockerfile and docker-compose security scanning.</p>
+        <p><a href="https://app.docker-audit.workers.dev">Launch app</a> · <a href="https://registry.modelcontextprotocol.io/servers/io.github.lazarus426666/docker-audit">Official MCP Registry</a></p>
+      </article>
+      <article class="card">
+        <span class="tag">Registry server</span>
+        <h2>agent-rules-lint</h2>
+        <p class="muted">Rules linting for agent instructions and prompt safety.</p>
+        <p><a href="https://app.agent-rules-lint.workers.dev">Launch app</a> · <a href="https://registry.modelcontextprotocol.io/servers/io.github.lazarus426666/agent-rules-lint">Official MCP Registry</a></p>
+      </article>
+      <article class="card">
+        <span class="tag">Registry server</span>
+        <h2>actions-audit</h2>
+        <p class="muted">GitHub Actions workflow supply-chain auditing.</p>
+        <p><a href="https://app.actions-audit.workers.dev">Launch app</a> · <a href="https://registry.modelcontextprotocol.io/servers/io.github.lazarus426666/actions-audit">Official MCP Registry</a></p>
+      </article>
+    </section>
+
+    <section class="panel">
+      <h2 id="pro">Pro access</h2>
+      <p class="muted">Use the live pro section for the enhanced workflow.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://app.toolshield-audit.workers.dev/#pro">Open Pro section</a>
       </div>
     </section>
 
-    <div class="grid">
-      <div class="card">
-        <h2>ToolShield Audit <small>v1.8.0</small></h2>
-        <p>MCP Tool Poisoning Scanner + Live Hosted Hub.</p>
-        <p><a href="https://app.toolshield-audit.workers.dev/">Interactive scanner</a> · <a href="https://app.toolshield-audit.workers.dev/#pro">$19 / 25 AI Audits Pro CI/CD API Key</a></p>
-        <p><a href="https://registry.modelcontextprotocol.io/servers/io.github.lazarus426666/toolshield-audit">Official MCP Registry package</a></p>
-        <p><a href="https://app.toolshield-audit.workers.dev/guides/mcp-tool-poisoning">Guide</a></p>
-      </div>
-      <div class="card">
-        <h2>Docker Audit <small>v1.0.0</small></h2>
-        <p>Dockerfile &amp; docker-compose Security Scanner + MCP Server.</p>
-        <p><a href="https://app.docker-audit.workers.dev/">Interactive scanner</a></p>
-        <p><a href="https://registry.modelcontextprotocol.io/servers/io.github.lazarus426666/docker-audit">Official MCP Registry package</a></p>
-        <p><a href="https://app.docker-audit.workers.dev/guides/dockerfile-security">Guide</a></p>
-      </div>
-      <div class="card">
-        <h2>Agent Rules Lint <small>v1.1.3</small></h2>
-        <p><code>.cursorrules</code> / <code>CLAUDE.md</code> / <code>AGENTS.md</code> Prompt-Injection Linter.</p>
-        <p><a href="https://app.agent-rules-lint.workers.dev/">Interactive scanner</a></p>
-        <p><a href="https://registry.modelcontextprotocol.io/servers/io.github.lazarus426666/agent-rules-lint">Official MCP Registry package</a></p>
-        <p><a href="https://app.agent-rules-lint.workers.dev/guides/prompt-injection-linting">Guide</a></p>
-      </div>
-      <div class="card">
-        <h2>Actions Audit <small>v1.1.3</small></h2>
-        <p>GitHub Actions Supply-Chain Auditor.</p>
-        <p><a href="https://app.actions-audit.workers.dev/">Interactive scanner</a></p>
-        <p><a href="https://registry.modelcontextprotocol.io/servers/io.github.lazarus426666/actions-audit">Official MCP Registry package</a></p>
-        <p><a href="https://app.actions-audit.workers.dev/guides/github-actions-security">Guide</a></p>
-      </div>
-    </div>
-
-    <h2>One-page MCP config</h2>
-    <pre>{
+    <section class="panel">
+      <h2>Copy-paste MCP config</h2>
+      <p class="muted">Add these live servers to your MCP client.</p>
+      <pre>{
   "mcpServers": {
-    "toolshield-audit": {"url": "https://app.toolshield-audit.workers.dev/mcp"},
-    "docker-audit": {"url": "https://app.docker-audit.workers.dev/mcp"},
-    "agent-rules-lint": {"url": "https://app.agent-rules-lint.workers.dev/mcp"},
-    "actions-audit": {"url": "https://app.actions-audit.workers.dev/mcp"}
+    "toolshield-audit": {
+      "url": "https://app.toolshield-audit.workers.dev/mcp"
+    },
+    "docker-audit": {
+      "url": "https://app.docker-audit.workers.dev/mcp"
+    },
+    "agent-rules-lint": {
+      "url": "https://app.agent-rules-lint.workers.dev/mcp"
+    },
+    "actions-audit": {
+      "url": "https://app.actions-audit.workers.dev/mcp"
+    }
   }
 }</pre>
+    </section>
 
-    <h2>Guides</h2>
-    <ul>
-      <li><a href="https://app.toolshield-audit.workers.dev/guides/mcp-tool-poisoning">MCP Tool Poisoning</a></li>
-      <li><a href="https://app.docker-audit.workers.dev/guides/dockerfile-security">Dockerfile &amp; compose security</a></li>
-      <li><a href="https://app.agent-rules-lint.workers.dev/guides/prompt-injection-linting">Prompt-injection linting</a></li>
-      <li><a href="https://app.actions-audit.workers.dev/guides/github-actions-security">GitHub Actions supply-chain</a></li>
-    </ul>
+    <section class="panel">
+      <h2>Quick links</h2>
+      <div class="links">
+        <a href="https://app.toolshield-audit.workers.dev/directory">Live directory</a>
+        <a href="https://app.toolshield-audit.workers.dev/#pro">Pro workflow</a>
+        <a href="https://registry.modelcontextprotocol.io/servers/io.github.lazarus426666/toolshield-audit">toolshield-audit registry entry</a>
+        <a href="https://registry.modelcontextprotocol.io/servers/io.github.lazarus426666/docker-audit">docker-audit registry entry</a>
+        <a href="https://registry.modelcontextprotocol.io/servers/io.github.lazarus426666/agent-rules-lint">agent-rules-lint registry entry</a>
+        <a href="https://registry.modelcontextprotocol.io/servers/io.github.lazarus426666/actions-audit">actions-audit registry entry</a>
+      </div>
+      <div class="footer">Public MCP security hub.</div>
+    </section>
   </main>
 </body>
 </html>

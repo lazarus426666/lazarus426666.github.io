@@ -1,0 +1,27 @@
+MCP Security Tools Hub
+
+Public hub for live MCP security tools and directory access.
+
+Primary links:
+- https://app.toolshield-audit.workers.dev
+- https://app.toolshield-audit.workers.dev/directory
+- https://app.toolshield-audit.workers.dev/#pro
+- https://app.docker-audit.workers.dev
+- https://app.agent-rules-lint.workers.dev
+- https://app.actions-audit.workers.dev
+
+Official MCP Registry servers:
+- toolshield-audit
+- docker-audit
+- agent-rules-lint
+- actions-audit
+
+Copy-paste MCP config:
+{
+  "mcpServers": {
+    "toolshield-audit": {"url": "https://app.toolshield-audit.workers.dev/mcp"},
+    "docker-audit": {"url": "https://app.docker-audit.workers.dev/mcp"},
+    "agent-rules-lint": {"url": "https://app.agent-rules-lint.workers.dev/mcp"},
+    "actions-audit": {"url": "https://app.actions-audit.workers.dev/mcp"}
+  }
+}
