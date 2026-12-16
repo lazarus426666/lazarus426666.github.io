@@ -1,6 +1,14 @@
 MCP Security Tools Hub
 
+ToolShield Audit v1.11.0
+
 Public hub for live MCP security tools and directory access.
+
+Highlights:
+- 90-Repo MCP Security Directory
+- 1-Click Deep Remediation Pack (Markdown + SARIF + Patch + CI Gate)
+- Copy-Paste GitHub Actions CI + Live Grade Badge
+- Official MCP Registry servers: toolshield-audit, docker-audit, agent-rules-lint, actions-audit
 
 Primary links:
 - https://app.toolshield-audit.workers.dev

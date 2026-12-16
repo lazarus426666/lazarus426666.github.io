@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index,follow">
   <meta name="description" content="Public MCP security hub with live tools, directory access, and copy-pasteable MCP server configuration.">
-  <title>MCP Security Tools Hub</title>
+  <title>ToolShield Audit v1.11.0 | MCP Security Tools Hub</title>
   <link rel="canonical" href="https://lazarus426666.github.io/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +24,7 @@
     a:hover{text-decoration:underline;color:#e1ebff}
     .hero,.card,.panel{border:1px solid var(--line);border-radius:22px;background:linear-gradient(180deg,rgba(16,27,51,.92),rgba(13,23,42,.96));box-shadow:0 18px 60px rgba(0,0,0,.28)}
     .hero{padding:34px 28px;margin-bottom:18px}
-    .sub{font-size:1.06rem;color:var(--muted);max-width:66ch}
+    .sub{font-size:1.06rem;color:var(--muted);max-width:72ch}
     .pills{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 20px}
     .pill{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;background:rgba(126,162,255,.12);border:1px solid rgba(126,162,255,.22);color:#dfe8ff;font-weight:700;font-size:.86rem}
     .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
@@ -44,6 +44,7 @@
     ul{margin:12px 0 0;padding-left:20px}
     li{margin:8px 0}
     .footer{margin-top:20px;color:var(--muted);font-size:.95rem}
+    .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,212,107,.35);background:rgba(255,212,107,.12);color:#ffe9a7;font-weight:800;margin-bottom:14px}
     @media (max-width:640px){main{padding:18px 14px 30px}.hero{padding:24px 18px}.btn{width:100%}}
   </style>
   <script type="application/ld+json">
@@ -64,14 +65,15 @@
 <body>
   <main>
     <section class="hero">
+      <span class="badge">ToolShield Audit v1.11.0</span>
       <span class="tag">Official MCP Registry servers</span>
-      <h1>MCP Security Tools Hub</h1>
-      <p class="sub">A crisp public landing page for live MCP security tools, the directory, and a ready-to-paste configuration for supported servers.</p>
+      <h1>90-Repo MCP Security Directory</h1>
+      <p class="sub">A public landing page for the 90-Repo MCP Security Directory, 1-Click Deep Remediation Pack, and copy-pasteable GitHub Actions CI with a live grade badge.</p>
       <div class="pills">
-        <span class="pill">Live tools</span>
-        <span class="pill">Official registry</span>
-        <span class="pill">Public directory</span>
-        <span class="pill">Copy-paste config</span>
+        <span class="pill">90-Repo MCP Security Directory</span>
+        <span class="pill">1-Click Deep Remediation Pack (Markdown + SARIF + Patch + CI Gate)</span>
+        <span class="pill">Copy-Paste GitHub Actions CI + Live Grade Badge</span>
+        <span class="pill">Official MCP Registry</span>
       </div>
       <div class="actions">
         <a class="btn primary" href="https://app.toolshield-audit.workers.dev">Open ToolShield Audit</a>
@@ -113,6 +115,14 @@
       <div class="actions">
         <a class="btn primary" href="https://app.toolshield-audit.workers.dev/#pro">Open Pro section</a>
       </div>
+    </section>
+
+    <section class="panel">
+      <h2>1-Click Deep Remediation Pack</h2>
+      <p class="muted">Markdown + SARIF + Patch + CI Gate output for fast remediation.</p>
+      <pre>{
+  "remediationPack": ["markdown", "sarif", "patch", "ci-gate"]
+}</pre>
     </section>
 
     <section class="panel">
