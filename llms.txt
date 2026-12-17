@@ -14,9 +14,9 @@ Primary links:
 - https://app.toolshield-audit.workers.dev
 - https://app.toolshield-audit.workers.dev/directory
 - https://app.toolshield-audit.workers.dev/#pro
-- https://app.docker-audit.workers.dev
-- https://app.agent-rules-lint.workers.dev
-- https://app.actions-audit.workers.dev
+- https://app.toolshield-audit.workers.dev/docker
+- https://app.toolshield-audit.workers.dev/rules
+- https://app.toolshield-audit.workers.dev/actions
 
 Official MCP Registry servers:
 - toolshield-audit
@@ -28,8 +28,8 @@ Copy-paste MCP config:
 {
   "mcpServers": {
     "toolshield-audit": {"url": "https://app.toolshield-audit.workers.dev/mcp"},
-    "docker-audit": {"url": "https://app.docker-audit.workers.dev/mcp"},
-    "agent-rules-lint": {"url": "https://app.agent-rules-lint.workers.dev/mcp"},
-    "actions-audit": {"url": "https://app.actions-audit.workers.dev/mcp"}
+    "docker-audit": {"url": "https://app.toolshield-audit.workers.dev/docker/mcp"},
+    "agent-rules-lint": {"url": "https://app.toolshield-audit.workers.dev/rules/mcp"},
+    "actions-audit": {"url": "https://app.toolshield-audit.workers.dev/actions/mcp"}
   }
 }
