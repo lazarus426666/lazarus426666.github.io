@@ -1,0 +1,35 @@
+MCP Security Tools Hub
+
+ToolShield Audit v1.11.0
+
+Public hub for live MCP security tools and directory access.
+
+Highlights:
+- 90-Repo MCP Security Directory
+- 1-Click Deep Remediation Pack (Markdown + SARIF + Patch + CI Gate)
+- Copy-Paste GitHub Actions CI + Live Grade Badge
+- Official MCP Registry servers: toolshield-audit, docker-audit, agent-rules-lint, actions-audit
+
+Primary links:
+- https://app.toolshield-audit.workers.dev
+- https://app.toolshield-audit.workers.dev/directory
+- https://app.toolshield-audit.workers.dev/#pro
+- https://app.toolshield-audit.workers.dev/docker
+- https://app.toolshield-audit.workers.dev/rules
+- https://app.toolshield-audit.workers.dev/actions
+
+Official MCP Registry servers:
+- toolshield-audit
+- docker-audit
+- agent-rules-lint
+- actions-audit
+
+Copy-paste MCP config:
+{
+  "mcpServers": {
+    "toolshield-audit": {"url": "https://app.toolshield-audit.workers.dev/mcp"},
+    "docker-audit": {"url": "https://app.toolshield-audit.workers.dev/mcp/docker"},
+    "agent-rules-lint": {"url": "https://app.toolshield-audit.workers.dev/mcp/rules"},
+    "actions-audit": {"url": "https://app.toolshield-audit.workers.dev/mcp/actions"}
+  }
+}
