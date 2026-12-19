@@ -1,6 +1,6 @@
 MCP Security Tools Hub
 
-ToolShield Audit v1.11.0
+ToolShield Audit v1.14.22
 
 Public hub for live MCP security tools and directory access.
 
