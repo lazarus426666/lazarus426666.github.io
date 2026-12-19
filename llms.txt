@@ -1,6 +1,6 @@
 MCP Security Tools Hub
 
-ToolShield Audit v1.14.22
+ToolShield Audit v1.14.25
 
 Public hub for live MCP security tools and directory access.
 
@@ -33,3 +33,11 @@ Copy-paste MCP config:
     "actions-audit": {"url": "https://app.toolshield-audit.workers.dev/mcp/actions"}
   }
 }
+
+Discovery manifests (machine-readable):
+https://app.toolshield-audit.workers.dev/llms.txt
+https://app.toolshield-audit.workers.dev/llms-full.txt
+https://app.toolshield-audit.workers.dev/.well-known/mcp.json
+https://app.toolshield-audit.workers.dev/.well-known/mcp/server-card.json
+https://app.toolshield-audit.workers.dev/.well-known/ai-plugin.json
+https://app.toolshield-audit.workers.dev/openapi.json
